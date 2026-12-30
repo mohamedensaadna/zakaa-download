@@ -10,7 +10,11 @@
 
 يتضمن تقارير تشغيلية، وإدارة للمستخدمين والصلاحيات، واستيرادًا وتصديرًا للبيانات، ونسخًا احتياطيًا محليًا. يعمل على Windows وتُحفظ بياناته في قاعدة بيانات محلية.
 
-[![تحميل برنامج زكاء](https://img.shields.io/badge/تحميل_البرنامج-Windows-blue?style=for-the-badge)](https://github.com/mohamedensaadna/zakaa-download/raw/refs/heads/main/Zakaa-Setup-1.0.0.exe)
+<p align="center">
+  <a href="https://github.com/mohamedensaadna/zakaa-download/raw/refs/heads/main/Zakaa-Setup-1.0.0.exe">
+    <img src="assets/download-button.svg" width="340" alt="تحميل برنامج زكاء لنظام Windows — الإصدار 1.0.0">
+  </a>
+</p>
 
 ## معلومات الملف
 
