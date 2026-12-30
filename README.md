@@ -12,7 +12,8 @@
 
 <p align="center">
   <a href="https://github.com/mohamedensaadna/zakaa-download/raw/refs/heads/main/Zakaa-Setup-1.0.0.exe">
-    <img src="assets/download-button.svg" width="340" alt="تحميل برنامج زكاء لنظام Windows — الإصدار 1.0.0">
+    <img src="assets/zakaa-icon.png" width="64" alt="أيقونة برنامج زكاء" align="middle">
+    <img src="assets/download-button.svg" width="340" alt="تحميل برنامج زكاء لنظام Windows — الإصدار 1.0.0" align="middle">
   </a>
 </p>
 
