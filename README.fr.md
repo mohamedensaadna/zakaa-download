@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/zakaa-icon.png" width="160" alt="Icône de Zakaa"></p>
 <h1 align="center">Zakaa</h1>
-<p align="center"><b>Logiciel de gestion pour commerces, en arabe et en français</b></p>
+<p align="center"><b>Logiciel de gestion pour les commerces, en arabe et en français</b></p>
 
 <p align="center">
   <a href="https://github.com/mohamedensaadna/zakaa-download/raw/refs/heads/main/Zakaa-Setup-1.0.0.exe">
@@ -31,7 +31,7 @@
 
 - 🔐 **Administration :** utilisateurs et permissions, journal d’audit, profil du commerce et récupération du compte administrateur.
 
-- 🌐 **Arabe et français :** interfaces RTL et LTR, devises MRU et MRO avec affichage double facultatif.
+- 🌐 **Arabe et français :** interface disponible dans les deux langues, avec l’ouguiya nouvelle (MRU) et l’ouguiya ancienne (MRO), affichables ensemble.
 
 - 📱 **WhatsApp :** préparation d’un PDF ou d’un résumé quotidien ; l’envoi est effectué par l’utilisateur.
 
