@@ -60,6 +60,10 @@ Empreinte attendue :
 ```
 </details>
 
+## 🚀 Évolutions prévues
+
+Des versions futures sont envisagées pour un réseau local ou le cloud, avec prise en charge des téléphones mobiles. Ces options ne sont pas disponibles dans la version actuelle.
+
 ## ℹ️ À savoir
 
 - L’essai dure 30 jours ; ensuite, l’application passe en lecture seule jusqu’à son activation.
