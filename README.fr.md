@@ -37,10 +37,9 @@
 
 ## 💳 Portefeuilles et comptes bancaires
 
-- Ajoutez un compte pour chaque numéro utilisé avec des applications comme **Bankily**, **Masrivi**, **SEDAD**, **BIMBANK**, et d’autres. Vous pouvez enregistrer plusieurs portefeuilles, même auprès du même service.
-- Donnez un nom facile à reconnaître, par exemple « Bankily - Ahmed », puis saisissez le numéro de téléphone. Pour un compte bancaire, indiquez le nom de la banque et le numéro du compte si vous l’avez.
-- Chaque compte a son propre solde. Choisissez le compte voulu pour une vente, un achat, un encaissement ou un règlement, consultez ses opérations et transférez de l’argent entre vos comptes.
-- Vous pouvez aussi ajouter d’autres portefeuilles et banques depuis la liste des fournisseurs de services dans l’écran des comptes.
+Zakaa permet d’enregistrer les comptes de portefeuilles électroniques comme **Bankily**, **Masrivi**, **SEDAD**, **BIMBANK** et d’autres, ainsi que les comptes bancaires. Chaque compte possède un solde et un historique consultables dans le logiciel.
+
+**À noter :** Zakaa n’effectue pas de paiement ni de virement dans les applications de portefeuille ou de banque. L’utilisateur réalise l’opération dans l’application du fournisseur, puis l’enregistre dans Zakaa pour suivre ses comptes.
 
 ## ⬇️ Installation
 
