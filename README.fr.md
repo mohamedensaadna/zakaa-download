@@ -41,6 +41,10 @@ Zakaa permet d’enregistrer les comptes de portefeuilles électroniques comme *
 
 **À noter :** Zakaa n’effectue pas de paiement ni de virement dans les applications de portefeuille ou de banque. L’utilisateur réalise l’opération dans l’application du fournisseur, puis l’enregistre dans Zakaa pour suivre ses comptes.
 
+## 📥 Passer à Zakaa depuis Excel
+
+Si les données de votre commerce sont déjà dans Excel ou CSV, vous pouvez importer les produits, les clients et les fournisseurs pour démarrer plus facilement avec Zakaa. Selon les colonnes disponibles, l’import peut reprendre les prix et quantités actuels des produits, les coordonnées et les soldes des tiers. Le logiciel reconnaît les en-têtes en arabe, en français ou en anglais et permet de vérifier les données avant leur enregistrement. L’import est disponible pendant la configuration initiale ; l’historique des anciennes factures de vente et d’achat n’est pas importé.
+
 ## ⬇️ Installation
 
 1. Téléchargez et ouvrez `Zakaa-Setup-1.0.0.exe`.
