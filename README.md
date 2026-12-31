@@ -1,6 +1,9 @@
 <div dir="rtl">
 
-<p align="center"><b>العربية</b> | <a href="README.fr.md">Français</a></p>
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/العربية-مفعّل-2ea44f?style=for-the-badge" alt="العربية"></a>
+  <a href="README.fr.md"><img src="https://img.shields.io/badge/Français-disponible-0052cc?style=for-the-badge" alt="Français"></a>
+</p>
 
 <p align="center">
   <img src="assets/zakaa-icon.png" width="160" alt="أيقونة برنامج زكاء">
