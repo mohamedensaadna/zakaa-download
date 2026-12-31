@@ -21,7 +21,7 @@
 
 - 👥 **Tiers et employés :** clients, fournisseurs, relevés et soldes, plafonds de crédit, dossiers employés et paies.
 
-- 💰 **Caisse et comptes :** espèces, portefeuilles et banques, dépenses, capital, prêts, encaissements, règlements, virements et clôture quotidienne.
+- 💰 **Caisse et comptes :** espèces, portefeuilles et banques, dépenses, encaissements, règlements, virements et clôture quotidienne.
 
 - 📊 **Rapports :** indicateurs quotidiens, ventes, achats, stock, bénéfices, dépenses et soldes ; outils facultatifs de comptabilité et de zakat.
 
@@ -34,6 +34,13 @@
 - 🌐 **Arabe et français :** interfaces RTL et LTR, devises MRU et MRO avec affichage double facultatif.
 
 - 📱 **WhatsApp :** préparation d’un PDF ou d’un résumé quotidien ; l’envoi est effectué par l’utilisateur.
+
+## 💳 Portefeuilles et comptes bancaires
+
+- Ajoutez un compte pour chaque numéro utilisé avec des applications comme **Bankily**, **Masrivi**, **SEDAD**, **BIMBANK**, et d’autres. Vous pouvez enregistrer plusieurs portefeuilles, même auprès du même service.
+- Donnez un nom facile à reconnaître, par exemple « Bankily - Ahmed », puis saisissez le numéro de téléphone. Pour un compte bancaire, indiquez le nom de la banque et le numéro du compte si vous l’avez.
+- Chaque compte a son propre solde. Choisissez le compte voulu pour une vente, un achat, un encaissement ou un règlement, consultez ses opérations et transférez de l’argent entre vos comptes.
+- Vous pouvez aussi ajouter d’autres portefeuilles et banques depuis la liste des fournisseurs de services dans l’écran des comptes.
 
 ## ⬇️ Installation
 
