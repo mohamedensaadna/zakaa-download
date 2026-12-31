@@ -16,14 +16,23 @@
 ## ✨ Fonctionnalités
 
 - 📦 **Produits et stock :** unités, emballages, prix et codes-barres, vente au détail ou en gros, alertes de stock et de péremption, ajustements.
+
 - 🧾 **Ventes et achats :** factures, paiements complets ou partiels, remises, TVA de vente facultative, retours, annulations, devis, bons de livraison, impression et PDF.
+
 - 👥 **Tiers et employés :** clients, fournisseurs, relevés et soldes, plafonds de crédit, dossiers employés et paies.
+
 - 💰 **Caisse et comptes :** espèces, portefeuilles et banques, dépenses, capital, prêts, encaissements, règlements, virements et clôture quotidienne.
+
 - 📊 **Rapports :** indicateurs quotidiens, ventes, achats, stock, bénéfices, dépenses et soldes ; outils facultatifs de comptabilité et de zakat.
+
 - 🔄 **Transfert de données :** import Excel et CSV avec aperçu, export des listes de produits et de stock.
+
 - 💾 **Sauvegarde et restauration :** copies locales manuelles et automatiques, restauration SQLite, GZip ou chiffrée.
+
 - 🔐 **Administration :** utilisateurs et permissions, journal d’audit, profil du commerce et récupération du compte administrateur.
+
 - 🌐 **Arabe et français :** interfaces RTL et LTR, devises MRU et MRO avec affichage double facultatif.
+
 - 📱 **WhatsApp :** préparation d’un PDF ou d’un résumé quotidien ; l’envoi est effectué par l’utilisateur.
 
 ## ⬇️ Installation
@@ -48,5 +57,7 @@ Empreinte attendue :
 ## ℹ️ À savoir
 
 - L’essai dure 30 jours ; ensuite, l’application passe en lecture seule jusqu’à son activation.
+
 - L’export du stock est une liste de données, pas un outil de comptage des écarts réimportable. L’affectation des paiements à des factures précises et le rapport d’ancienneté des dettes ne sont pas encore disponibles.
+
 - Ne copiez pas uniquement le fichier de base de données pendant que l’application est ouverte ; utilisez la sauvegarde intégrée.
