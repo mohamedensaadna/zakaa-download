@@ -1,6 +1,5 @@
 <p align="center">
-  <a href="README.md"><img src="https://img.shields.io/badge/العربية-disponible-0052cc?style=for-the-badge" alt="العربية"></a>
-  <a href="README.fr.md"><img src="https://img.shields.io/badge/Français-actif-2ea44f?style=for-the-badge" alt="Français"></a>
+  <a href="README.md">العربية</a> · <a href="README.fr.md"><b>Français</b></a>
 </p>
 
 <p align="center"><img src="assets/zakaa-icon.png" width="160" alt="Icône de Zakaa"></p>
