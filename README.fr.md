@@ -1,53 +1,64 @@
 <p align="center">
-  <a href="README.md">العربية</a> · <a href="README.fr.md"><b>Français</b></a>
+  <a href="README.fr.md"><img src="assets/lang-fr-on.svg" height="40" alt="Français"></a><a href="README.md"><img src="assets/lang-ar-off.svg" height="40" alt="العربية"></a>
 </p>
 
-<p align="center"><img src="assets/zakaa-icon.png" width="160" alt="Icône de Zakaa"></p>
-<h1 align="center">Zakaa</h1>
-<p align="center"><b>Logiciel de gestion pour les commerces, en arabe et en français</b></p>
+<p align="center"><img src="assets/zakaa-icon.png" width="130" alt="Icône de Zakaa"></p>
+
+<h1 align="center">Zakaa | زكاء</h1>
+
+<p align="center"><b>Logiciel de gestion pour les commerces, en arabe et en français</b><br>
+Ventes, achats, stock, caisse et dettes dans un seul logiciel</p>
 
 <p align="center">
-  <a href="https://github.com/mohamedensaadna/zakaa-download/raw/refs/heads/main/Zakaa-Setup-1.0.2.exe">
-    <img src="assets/download-button-fr.svg" width="360" alt="Télécharger Zakaa pour Windows">
-  </a><br>
-  <sub>Version 1.0.2 • environ 46 Mio</sub>
+  <a href="https://github.com/mohamedensaadna/zakaa-download/raw/refs/heads/main/Zakaa-Setup-1.0.2.exe"><img src="assets/download-button-fr.svg" width="360" alt="Télécharger Zakaa pour Windows"></a><br>
+  <sub>Windows 10 ou plus récent (64 bits) • environ 46 Mio • essai de 30 jours</sub>
+</p>
+
+<p align="center">
+  <a href="#fonctionnalités">Fonctionnalités</a> •
+  <a href="#installation">Installation</a> •
+  <a href="#passer-à-zakaa-depuis-excel">Depuis Excel</a> •
+  <a href="#à-savoir">À savoir</a>
 </p>
 
 ---
 
-## ✨ Fonctionnalités
+## Fonctionnalités
 
-- 📦 **Produits et stock :** unités, emballages, prix et codes-barres, vente au détail ou en gros, alertes de stock et de péremption, ajustements.
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>📦 Produits et stock</b><br>Unités, emballages, prix et codes-barres, vente au détail ou en gros, alertes de stock et de péremption, ajustements.</td>
+    <td width="50%" valign="top"><b>🧾 Ventes et achats</b><br>Factures, paiements complets ou partiels, remises, TVA de vente facultative, retours, annulations, devis, bons de livraison, impression et PDF.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>👥 Tiers et employés</b><br>Clients, fournisseurs, relevés et soldes, plafonds de crédit, dossiers employés et paies.</td>
+    <td width="50%" valign="top"><b>💰 Caisse et comptes</b><br>Espèces, portefeuilles et banques, dépenses, encaissements, règlements, virements et clôture quotidienne.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>📊 Rapports</b><br>Indicateurs quotidiens, ventes, achats, stock, bénéfices, dépenses et soldes ; outils facultatifs de comptabilité et de zakat.</td>
+    <td width="50%" valign="top"><b>🔄 Transfert de données</b><br>Import Excel et CSV avec aperçu, export des listes de produits et de stock.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>💾 Sauvegarde et restauration</b><br>Copies locales manuelles et automatiques, restauration SQLite, GZip ou chiffrée.</td>
+    <td width="50%" valign="top"><b>🔐 Administration</b><br>Utilisateurs et permissions, journal d’audit, profil du commerce et récupération du compte administrateur.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>🌐 Arabe et français</b><br>Interface disponible dans les deux langues, avec l’ouguiya nouvelle (MRU) et l’ouguiya ancienne (MRO), affichables ensemble.</td>
+    <td width="50%" valign="top"><b>📱 WhatsApp</b><br>Préparation d’un PDF ou d’un résumé quotidien ; l’envoi est effectué par l’utilisateur.</td>
+  </tr>
+</table>
 
-- 🧾 **Ventes et achats :** factures, paiements complets ou partiels, remises, TVA de vente facultative, retours, annulations, devis, bons de livraison, impression et PDF.
-
-- 👥 **Tiers et employés :** clients, fournisseurs, relevés et soldes, plafonds de crédit, dossiers employés et paies.
-
-- 💰 **Caisse et comptes :** espèces, portefeuilles et banques, dépenses, encaissements, règlements, virements et clôture quotidienne.
-
-- 📊 **Rapports :** indicateurs quotidiens, ventes, achats, stock, bénéfices, dépenses et soldes ; outils facultatifs de comptabilité et de zakat.
-
-- 🔄 **Transfert de données :** import Excel et CSV avec aperçu, export des listes de produits et de stock.
-
-- 💾 **Sauvegarde et restauration :** copies locales manuelles et automatiques, restauration SQLite, GZip ou chiffrée.
-
-- 🔐 **Administration :** utilisateurs et permissions, journal d’audit, profil du commerce et récupération du compte administrateur.
-
-- 🌐 **Arabe et français :** interface disponible dans les deux langues, avec l’ouguiya nouvelle (MRU) et l’ouguiya ancienne (MRO), affichables ensemble.
-
-- 📱 **WhatsApp :** préparation d’un PDF ou d’un résumé quotidien ; l’envoi est effectué par l’utilisateur.
-
-## 💳 Portefeuilles et comptes bancaires
+## Portefeuilles et comptes bancaires
 
 Zakaa permet d’enregistrer les comptes de portefeuilles électroniques comme **Bankily**, **Masrivi**, **SEDAD**, **BIMBANK** et d’autres, ainsi que les comptes bancaires. Chaque compte possède un solde et un historique consultables dans le logiciel.
 
-**À noter :** Zakaa n’effectue pas de paiement ni de virement dans les applications de portefeuille ou de banque. L’utilisateur réalise l’opération dans l’application du fournisseur, puis l’enregistre dans Zakaa pour suivre ses comptes.
+> **À noter :** Zakaa n’effectue pas de paiement ni de virement dans les applications de portefeuille ou de banque. L’utilisateur réalise l’opération dans l’application du fournisseur, puis l’enregistre dans Zakaa pour suivre ses comptes.
 
-## 📥 Passer à Zakaa depuis Excel
+## Passer à Zakaa depuis Excel
 
-Si les données de votre commerce sont déjà dans Excel ou CSV, vous pouvez importer les produits, les clients et les fournisseurs pour démarrer plus facilement avec Zakaa. Selon les colonnes disponibles, l’import peut reprendre les prix et quantités actuels des produits, les coordonnées et les soldes des tiers. Le logiciel reconnaît les en-têtes en arabe, en français ou en anglais et permet de vérifier les données avant leur enregistrement. L’import est disponible pendant la configuration initiale ; l’historique des anciennes factures de vente et d’achat n’est pas importé.
+Si les données de votre commerce sont déjà dans Excel ou CSV, vous pouvez importer les produits, les clients et les fournisseurs pour démarrer plus facilement avec Zakaa. Selon les colonnes disponibles, l’import peut reprendre les prix et quantités actuels des produits, les coordonnées et les soldes des tiers. Le logiciel reconnaît les en-têtes en arabe, en français ou en anglais et permet de vérifier les données avant leur enregistrement. L’import est disponible pendant la saisie initiale, avant l’activation de la caisse ; l’historique des anciennes factures de vente et d’achat n’est pas importé.
 
-## ⬇️ Installation
+## Installation
 
 1. Téléchargez et ouvrez `Zakaa-Setup-1.0.2.exe`.
 2. Suivez les étapes d’installation. Zakaa fonctionne sous Windows et conserve les données localement.
@@ -66,13 +77,13 @@ B48F74B0179F9A487F17050FFC37AB66515EB1D2F426AAE1C60D0A0E5F0E7F22
 ```
 </details>
 
-## 🚀 Évolutions prévues
+## Évolutions prévues
 
 Des versions futures sont envisagées pour un réseau local ou le cloud, avec prise en charge des téléphones mobiles. Ces options ne sont pas disponibles dans la version actuelle.
 
-## ℹ️ À savoir
+## À savoir
 
-- L’essai dure 30 jours ; ensuite, l’application passe en lecture seule jusqu’à son activation.
+- L’essai dure 30 jours ; ensuite, l’application passe en lecture seule jusqu’à l’activation de la licence.
 
 - L’export du stock est une liste de données, pas un outil de comptage des écarts réimportable. L’affectation des paiements à des factures précises et le rapport d’ancienneté des dettes ne sont pas encore disponibles.
 
