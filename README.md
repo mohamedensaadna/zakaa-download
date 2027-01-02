@@ -12,7 +12,7 @@
 المبيعات والمشتريات والمخزون والصندوق والديون في برنامج واحد</p>
 
 <p align="center">
-  <a href="https://github.com/mohamedensaadna/zakaa-download/raw/refs/heads/main/Zakaa-Setup-1.0.2.exe"><img src="assets/download-button.svg" width="360" alt="تحميل برنامج زكاء لنظام Windows"></a><br>
+  <a href="https://github.com/mohamedensaadna/zakaa-download/raw/refs/heads/main/Zakaa-Setup-1.0.3.exe"><img src="assets/download-button.svg" width="360" alt="تحميل برنامج زكاء لنظام Windows"></a><br>
   <sub>ويندوز 10 أو أحدث (64 بت) • نحو 46 ميغابايت • تجربة 30 يومًا</sub>
 </p>
 
@@ -78,20 +78,30 @@
 
 ## التثبيت
 
-1. حمّل وافتح `Zakaa-Setup-1.0.2.exe`.
+1. حمّل وافتح `Zakaa-Setup-1.0.3.exe`.
 2. اتبع خطوات التثبيت. البرنامج يعمل على Windows ويحفظ البيانات محليًا.
+
+### إذا ظهر تحذير عند التحميل
+
+قد يعرض المتصفح أو ويندوز رسالة مثل «لا يتم تنزيل هذا الملف بشكل شائع» أو «قام Windows بحماية جهازك». سببها أن البرنامج جديد وغير موقّع رقميًا بعد، وليست نتيجة اكتشاف فيروس.
+
+1. تأكد أنك حمّلت الملف من هذه الصفحة، ويمكنك مطابقة البصمة أدناه.
+2. في المتصفح: افتح قائمة التنزيلات، ثم **…** بجانب الملف، ثم **الاحتفاظ** (Keep).
+3. عند فتح الملف: اضغط **مزيد من المعلومات** ثم **التشغيل على أي حال**.
+
+إذا ذكرت الرسالة اسم فيروس أو لم تتطابق البصمة، فلا تفتح الملف.
 
 <details>
 <summary>التحقق من سلامة الملف (اختياري)</summary>
 
 ```powershell
-Get-FileHash .\Zakaa-Setup-1.0.2.exe -Algorithm SHA256
+Get-FileHash .\Zakaa-Setup-1.0.3.exe -Algorithm SHA256
 ```
 
 البصمة المتوقعة:
 
 ```
-B48F74B0179F9A487F17050FFC37AB66515EB1D2F426AAE1C60D0A0E5F0E7F22
+AF948F087C7D3BA0A14347823E440BBF0FA772B0B98448CA85A8102325F364D7
 ```
 </details>
 

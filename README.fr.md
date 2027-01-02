@@ -10,7 +10,7 @@
 Ventes, achats, stock, caisse et dettes dans un seul logiciel</p>
 
 <p align="center">
-  <a href="https://github.com/mohamedensaadna/zakaa-download/raw/refs/heads/main/Zakaa-Setup-1.0.2.exe"><img src="assets/download-button-fr.svg" width="360" alt="Télécharger Zakaa pour Windows"></a><br>
+  <a href="https://github.com/mohamedensaadna/zakaa-download/raw/refs/heads/main/Zakaa-Setup-1.0.3.exe"><img src="assets/download-button-fr.svg" width="360" alt="Télécharger Zakaa pour Windows"></a><br>
   <sub>Windows 10 ou plus récent (64 bits) • environ 46 Mio • essai de 30 jours</sub>
 </p>
 
@@ -76,20 +76,30 @@ Si les données de votre commerce sont déjà dans Excel ou CSV, vous pouvez imp
 
 ## Installation
 
-1. Téléchargez et ouvrez `Zakaa-Setup-1.0.2.exe`.
+1. Téléchargez et ouvrez `Zakaa-Setup-1.0.3.exe`.
 2. Suivez les étapes d’installation. Zakaa fonctionne sous Windows et conserve les données localement.
+
+### Si un avertissement s’affiche
+
+Le navigateur ou Windows peut afficher « ce fichier n’est pas couramment téléchargé » ou « Windows a protégé votre ordinateur ». Le logiciel est récent et n’est pas encore signé numériquement ; ce message ne signifie pas qu’un virus a été détecté.
+
+1. Assurez-vous d’avoir téléchargé le fichier depuis cette page ; vous pouvez comparer l’empreinte ci-dessous.
+2. Dans le navigateur : ouvrez les téléchargements, cliquez sur **…** à côté du fichier, puis sur **Conserver** (Keep).
+3. À l’ouverture : cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.
+
+Si le message cite un nom de virus ou si l’empreinte ne correspond pas, n’ouvrez pas le fichier.
 
 <details>
 <summary>Vérifier l’intégrité du fichier (facultatif)</summary>
 
 ```powershell
-Get-FileHash .\Zakaa-Setup-1.0.2.exe -Algorithm SHA256
+Get-FileHash .\Zakaa-Setup-1.0.3.exe -Algorithm SHA256
 ```
 
 Empreinte attendue :
 
 ```
-B48F74B0179F9A487F17050FFC37AB66515EB1D2F426AAE1C60D0A0E5F0E7F22
+AF948F087C7D3BA0A14347823E440BBF0FA772B0B98448CA85A8102325F364D7
 ```
 </details>
 
