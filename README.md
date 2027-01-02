@@ -12,10 +12,10 @@
 <p align="center"><b>برنامج مكتبي لإدارة المحلات التجارية، بواجهة عربية وفرنسية</b></p>
 
 <p align="center">
-  <a href="https://github.com/mohamedensaadna/zakaa-download/raw/refs/heads/main/Zakaa-Setup-1.0.1.exe">
+  <a href="https://github.com/mohamedensaadna/zakaa-download/raw/refs/heads/main/Zakaa-Setup-1.0.2.exe">
     <img src="assets/download-button.svg" width="360" alt="تحميل برنامج زكاء لنظام Windows">
   </a><br>
-  <sub>الإصدار 1.0.1 • نحو 46 ميغابايت</sub>
+  <sub>الإصدار 1.0.2 • نحو 46 ميغابايت</sub>
 </p>
 
 ---
@@ -54,20 +54,20 @@
 
 ## ⬇️ التثبيت
 
-1. حمّل وافتح `Zakaa-Setup-1.0.1.exe`.
+1. حمّل وافتح `Zakaa-Setup-1.0.2.exe`.
 2. اتبع خطوات التثبيت. البرنامج يعمل على Windows ويحفظ البيانات محليًا.
 
 <details>
 <summary>التحقق من سلامة الملف (اختياري)</summary>
 
 ```powershell
-Get-FileHash .\Zakaa-Setup-1.0.1.exe -Algorithm SHA256
+Get-FileHash .\Zakaa-Setup-1.0.2.exe -Algorithm SHA256
 ```
 
 البصمة المتوقعة:
 
 ```
-9D138B7BC7C10A2271BAADCF7310991355F99D58467301821CDC97D2B10CA880
+B48F74B0179F9A487F17050FFC37AB66515EB1D2F426AAE1C60D0A0E5F0E7F22
 ```
 </details>
 

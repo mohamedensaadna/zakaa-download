@@ -7,10 +7,10 @@
 <p align="center"><b>Logiciel de gestion pour les commerces, en arabe et en français</b></p>
 
 <p align="center">
-  <a href="https://github.com/mohamedensaadna/zakaa-download/raw/refs/heads/main/Zakaa-Setup-1.0.1.exe">
+  <a href="https://github.com/mohamedensaadna/zakaa-download/raw/refs/heads/main/Zakaa-Setup-1.0.2.exe">
     <img src="assets/download-button-fr.svg" width="360" alt="Télécharger Zakaa pour Windows">
   </a><br>
-  <sub>Version 1.0.1 • environ 46 Mio</sub>
+  <sub>Version 1.0.2 • environ 46 Mio</sub>
 </p>
 
 ---
@@ -49,20 +49,20 @@ Si les données de votre commerce sont déjà dans Excel ou CSV, vous pouvez imp
 
 ## ⬇️ Installation
 
-1. Téléchargez et ouvrez `Zakaa-Setup-1.0.1.exe`.
+1. Téléchargez et ouvrez `Zakaa-Setup-1.0.2.exe`.
 2. Suivez les étapes d’installation. Zakaa fonctionne sous Windows et conserve les données localement.
 
 <details>
 <summary>Vérifier l’intégrité du fichier (facultatif)</summary>
 
 ```powershell
-Get-FileHash .\Zakaa-Setup-1.0.1.exe -Algorithm SHA256
+Get-FileHash .\Zakaa-Setup-1.0.2.exe -Algorithm SHA256
 ```
 
 Empreinte attendue :
 
 ```
-9D138B7BC7C10A2271BAADCF7310991355F99D58467301821CDC97D2B10CA880
+B48F74B0179F9A487F17050FFC37AB66515EB1D2F426AAE1C60D0A0E5F0E7F22
 ```
 </details>
 
