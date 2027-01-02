@@ -17,6 +17,7 @@
 </p>
 
 <p align="center">
+  <a href="#صور-من-البرنامج">صور</a> •
   <a href="#الخصائص">الخصائص</a> •
   <a href="#التثبيت">التثبيت</a> •
   <a href="#الانتقال-من-excel">الانتقال من Excel</a> •
@@ -24,6 +25,21 @@
 </p>
 
 ---
+
+## صور من البرنامج
+
+<p align="center"><img src="assets/screenshots/sales-ar.png" alt="فاتورة بيع جديدة"><br><sub>فاتورة بيع جديدة</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="assets/screenshots/products-ar.png" alt="المنتجات والأسعار والمخزون"><br><sub>المنتجات والأسعار والمخزون</sub></td>
+    <td width="50%" align="center" valign="top"><img src="assets/screenshots/parties-ar.png" alt="الزبائن والموردون وكشوف الحسابات"><br><sub>الزبائن والموردون وكشوف الحسابات</sub></td>
+  </tr>
+</table>
+
+<p align="center"><img src="assets/screenshots/reports-ar.png" alt="تقرير الأرباح"><br><sub>تقرير الأرباح</sub></p>
+
+<p align="center"><sub>البيانات الظاهرة في الصور تجريبية. اضغط على الصورة لتكبيرها.</sub></p>
 
 ## الخصائص
 

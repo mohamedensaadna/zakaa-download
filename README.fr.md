@@ -15,6 +15,7 @@ Ventes, achats, stock, caisse et dettes dans un seul logiciel</p>
 </p>
 
 <p align="center">
+  <a href="#aperçu">Aperçu</a> •
   <a href="#fonctionnalités">Fonctionnalités</a> •
   <a href="#installation">Installation</a> •
   <a href="#passer-à-zakaa-depuis-excel">Depuis Excel</a> •
@@ -22,6 +23,21 @@ Ventes, achats, stock, caisse et dettes dans un seul logiciel</p>
 </p>
 
 ---
+
+## Aperçu
+
+<p align="center"><img src="assets/screenshots/sales-fr.png" alt="Nouvelle facture de vente"><br><sub>Nouvelle facture de vente</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="assets/screenshots/products-fr.png" alt="Produits, prix et stock"><br><sub>Produits, prix et stock</sub></td>
+    <td width="50%" align="center" valign="top"><img src="assets/screenshots/parties-fr.png" alt="Clients, fournisseurs et relevés de compte"><br><sub>Clients, fournisseurs et relevés de compte</sub></td>
+  </tr>
+</table>
+
+<p align="center"><img src="assets/screenshots/reports-fr.png" alt="Rapport des bénéfices"><br><sub>Rapport des bénéfices</sub></p>
+
+<p align="center"><sub>Les données affichées sont fictives. Cliquez sur une image pour l’agrandir.</sub></p>
 
 ## Fonctionnalités
 
